@@ -1,0 +1,35 @@
+/* estilos generales */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* contenedor */
+.contenedor{
+    display: grid;
+    grid-auto-flow: column; /* Los elementos se colocan en columnas */
+    grid-auto-flow: row; /* Los elementos se colocan en filas */
+    grid-auto-flow: dense; /* Rellenar espacios vacíos */
+    border: 3px solid black;
+    padding: 10px;
+    gap: 10px;
+
+}
+
+/* estilos a los items del contedor */
+.item{
+    background-color: rgb(33, 33, 77);
+    color: rgb(185, 34, 34);
+    padding: 20px;
+    font-size: 1.5em;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+

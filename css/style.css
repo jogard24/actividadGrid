@@ -1,0 +1,49 @@
+/* Estilos generales */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* 1. Contenedor  */
+.contenedor {
+    
+    display: grid; 
+    
+    /* 2. Definición de Columnas (Grid Explícita) */
+    /* Definimos explícitamente solo 3 columnas. */
+    /* Cada columna tomará 1 fracción (1fr) del espacio disponible. */
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    /* Espacio entre las celdas */
+    gap: 10px; 
+    
+    /* 3. Filas creadas automáticamente (Grid Implícita) */
+    /* Definimos que las filas que se creen automáticamente (las implícitas) 
+       tengan una altura mínima de 100 píxeles. */
+    grid-auto-rows: minmax(100px, auto); 
+    
+    /* Visualización */
+    border: 3px solid #000000; /* Borde del contenedor */
+    padding: 10px;
+}
+
+/* 4. Estilo de los Items (Celdas) */
+.item {
+    background-color: #639fd3; /* Color de fondo claro */
+    color: #d11a1a;
+    padding: 20px;
+    display: flex; /* Para centrar el contenido */
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    /* Visualización: Borde de cada celda */
+    border: 1px solid #000000; 
+    border-radius: 5px;
+}

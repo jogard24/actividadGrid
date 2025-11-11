@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.titulo {
+    text-align: center;
+    margin: 20px 0;
+    font-family: 'Arial', sans-serif;
+    color: #000000;
+}
+
+/* El Contenedor de la Galería */
+.galeria {
+    /* 1. Habilita Grid */
+    display: grid;
+    
+    /* Espacio entre las fotos */
+    gap: 15px;
+    padding: 15px;
+    
+    /* CLAVE DE LA ADAPTACIÓN  */
+    /* Define columnas que se autoajustan y rellenan el espacio */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Explicación de la magia: grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   
+   - repeat(): Repite la definición de las pistas (columnas).
+   - auto-fit: Indica a la cuadrícula que cree tantas columnas como quepan.
+   - minmax(200px, 1fr): Define el tamaño de cada columna:
+     - Mínimo: 200px (Nunca será más pequeña de 200px).
+     - Máximo: 1fr (Si hay espacio, comparte equitativamente el resto del ancho).
+*/
+
+
+/* Estilos para las Fotos (para que se ajusten bien) */
+.item {
+    /* Asegura que no haya padding para que la imagen llene la celda */
+    padding: 0; 
+    overflow: hidden; /* Oculta cualquier desbordamiento de la imagen */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.item img {
+    /* Hace que la imagen llene el 100% de su contenedor (.foto) */
+    width: 100%;
+    height: 100%;
+    
+    /* Asegura que la imagen no se distorsione al llenar la celda */
+    object-fit: cover; 
+    
+    /* Pequeña transición para un efecto visual suave al redimensionar */
+    transition: transform 0.3s ease;
+}
+
+/* Un pequeño efecto de zoom al pasar el ratón */
+.item img:hover {
+    transform: scale(1.05);
+}
